@@ -315,46 +315,126 @@
 /* Mobile */
 @media (max-width: 768px) {
   .experience-section {
-    padding: 70px 0 80px;
+    padding: 70px 0 60px;
   }
 
   .xs-heading {
-    margin-bottom: 28px;
+    margin-bottom: 20px;
   }
 
   .xs-card {
-    top: calc(85px + var(--i) * 14px);
-    grid-template-columns: 1fr;
-    gap: 12px;
+    top: calc(85px + var(--i) * 12px);
+    grid-template-columns: 72px 1fr;
+    column-gap: 14px;
+    row-gap: 0;
     min-height: 0;
-    padding: 22px 18px 24px;
+    margin-bottom: 18px;
+    padding: 18px 16px 18px;
     border-radius: 18px;
   }
 
+  /* Let the text blocks join the card grid so the logo can sit beside them */
+  .xs-main {
+    display: contents;
+  }
+
+  /* Logo: small, top-left, spans badge + title + company rows */
   .xs-visual {
-    width: 140px;
-    height: 125px;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    align-self: start;
+    width: 72px;
+    height: 72px;
   }
 
   .xs-vis-logo {
-    width: 110px;
-    height: 110px;
-    padding: 18px;
-    border-radius: 20px;
+    width: 72px;
+    height: 72px;
+    padding: 12px;
+    border-radius: 16px;
+    box-shadow: 0 0 24px rgba(var(--rgb), 0.25);
   }
 
+  /* Two overlapping badges (OSCI card), scaled to fit the small slot */
   .xs-vis-badge {
-    width: 95px;
-    height: 95px;
-    border-radius: 18px;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
   }
 
+  /* Badge pill row */
   .xs-top {
+    grid-column: 2;
+    grid-row: 1;
     flex-wrap: wrap;
-    margin-bottom: 14px;
+    margin-bottom: 8px;
+  }
+
+  /* Cards without a badge (Sapphire): drop the empty row */
+  .xs-top:not(:has(.xs-badge)) {
+    display: none;
   }
 
   .xs-period {
     display: none;
+  }
+
+  .xs-badge {
+    padding: 3px 10px;
+    font-size: 11px;
+  }
+
+  .xs-main h3 {
+    grid-column: 2;
+    grid-row: 2;
+    font-size: 1.2rem;
+    line-height: 1.15;
+  }
+
+  .xs-org {
+    grid-column: 2;
+    grid-row: 3;
+    margin-top: 6px;
+    font-size: 13px;
+  }
+
+  /* Description + tags take the full card width below */
+  .xs-points {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    margin-top: 14px;
+    gap: 10px;
+  }
+
+  .xs-point {
+    grid-template-columns: 18px 1fr;
+    gap: 10px;
+  }
+
+  .xs-point svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .xs-point h4 {
+    font-size: 13.5px;
+  }
+
+  .xs-point p {
+    margin-top: 3px;
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+
+  .xs-tags {
+    grid-column: 1 / -1;
+    grid-row: 5;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .xs-tags li {
+    padding: 3px 10px;
+    font-size: 11px;
   }
 }
