@@ -1,3 +1,4 @@
+import PenguinIntro from "./components/PenguinIntro";
 import AnimatedBackground from "./components/AnimatedBackground";
 import CustomCursor from "./components/CustomCursor";
 import Navbar from "./components/Navbar";
@@ -17,6 +18,7 @@ function App() {
       <CustomCursor />
       <Navbar />
       <main>
+        <PenguinIntro/>
         <Hero />
         <About />
         <Marquee />
