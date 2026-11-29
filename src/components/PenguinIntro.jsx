@@ -328,7 +328,7 @@ export default function PenguinIntro({ onFinish, once = false, storageKey = "pen
             {bubble && (
               <div className="pg-bubble-anchor">
                 <div className={`pg-bubble${bubble === "out" ? " is-out" : ""}`}>
-                  Hiii! <span className="pg-wavehand">👋</span>
+                  Heyy!<span className="pg-wavehand">👋</span>
                 </div>
               </div>
             )}

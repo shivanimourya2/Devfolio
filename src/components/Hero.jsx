@@ -351,7 +351,7 @@ useEffect(() => {
 
             {/* X */}
             <a
-              href="https://x.com/shivanimouryaa2"
+              href="https://x.com/shivanimouryaa"
               target="_blank"
               rel="noopener noreferrer"
               className="hero-social-item"
